@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<kyero><feed_version>3</feed_version></kyero>
+<property>
+<id>RMI00037</id>
+<date>2026-12-22 21:00:00</date>
+<ref>EXP14097</ref>
+<price>925000</price>
+<currency>EUR</currency>
+<price_freq>sale</price_freq>
+<new_build>0</new_build>
+<type>Chalet</type>
+<town>Vícar</town>
+<province>Almería</province>
+<country>spain</country>
+<postal_code>04727</postal_code>
+<location><latitude>36.838560</latitude><longitude>-2.616514</longitude></location>
+<location_detail>La Envía Golf</location_detail>
+<beds>6</beds>
+<baths>4</baths>
+<pool>1</pool>
+<surface_area><built>429</built><plot>1265</plot></surface_area>
+<energy_rating><efficiency_grade>D</efficiency_grade><consumption>D</consumption><consumption_value>84.2</consumption_value><emissions>C</emissions><emissions_value>15.4</emissions_value></energy_rating>
+<catastral></catastral>
+<desc><es>Imagina despertarte sin ruidos.
+Sin tráfico.
+Sin prisas.
+Solo el silencio elegante de La Envía Golf y la luz entrando suavemente.
+
+A solo 7 km del mar, lejos del bullicio, este chalet es un refugio privado donde el tiempo se vive distinto.
+429 m2 construidos (344 útiles) sobre una parcela de 1.275 m2 (el espacio de dos chalets). Aquí la amplitud se siente.
+
+Jardines envolviendo la vivienda.
+Privacidad real.
+Sin miradas.
+Sin vecinos encima.
+Solo calma. Solo libertad.
+
+6 habitaciones: 5 dormitorios y una sala de televisión. Salón comedor y recepción.
+Gran salón con chimenea.
+Sótano independiente tipo apartamento con salón-comedor, cocina, chimenea, aseo y dormitorio.
+Cuatro baños y un aseo.
+Calidad que impresiona: mármol blanco Macael en la vivienda, suelos de parquet en los dormitorios, baños en travertino y cerramientos de alta gama.
+
+Y fuera... el verdadero espectáculo.
+Piscina privada con ducha y aseo.
+Jardines.
+Terraza acristalada.
+
+Mañanas de café en la terraza acristalada mientras el sol recorre la vivienda gracias a su orientación 360º.
+Tardes de verano entre risas, amigos y chapuzones interminables.
+Noches tranquilas con la brisa suave del golf y una copa de vino bajo las estrellas.
+
+Cochera para dos vehículos y espacio para muchos más. Aquí el aparcamiento nunca será un problema.
+
+Porque oportunidades así no aparecen dos veces.</es></desc>
+<features><feature>Piscina privada</feature><feature>Jardín</feature><feature>Garaje</feature><feature>Trastero</feature><feature>Terraza</feature><feature>Aire acondicionado</feature><feature>Calefacción</feature><feature>Chimenea</feature></features>
+<images>
+<image id="1"><url>https://fotos15.apinmo.com/8930/28861227/6-3.jpg</url></image>
+<image id="2"><url>https://fotos15.apinmo.com/8930/28861227/6-13.jpg</url></image>
+<image id="3"><url>https://fotos15.apinmo.com/8930/28861227/6-28.jpg</url></image>
+<image id="4"><url>https://fotos15.apinmo.com/8930/28861227/6-33.jpg</url></image>
+<image id="5"><url>https://fotos15.apinmo.com/8930/28861227/6-14.jpg</url></image>
+<image id="6"><url>https://fotos15.apinmo.com/8930/28861227/6-11.jpg</url></image>
+<image id="7"><url>https://fotos15.apinmo.com/8930/28861227/6-31.jpg</url></image>
+<image id="8"><url>https://fotos15.apinmo.com/8930/28861227/6-30.jpg</url></image>
+<image id="9"><url>https://fotos15.apinmo.com/8930/28861227/6-12.jpg</url></image>
+<image id="10"><url>https://fotos15.apinmo.com/8930/28861227/6-29.jpg</url></image>
+<image id="11"><url>https://fotos15.apinmo.com/8930/28861227/6-50.jpg</url></image>
+<image id="12"><url>https://fotos15.apinmo.com/8930/28861227/6-55.jpg</url></image>
+<image id="13"><url>https://fotos15.apinmo.com/8930/28861227/6-5.jpg</url></image>
+<image id="14"><url>https://fotos15.apinmo.com/8930/28861227/6-51.jpg</url></image>
+<image id="15"><url>https://fotos15.apinmo.com/8930/28861227/6-49.jpg</url></image>
+<image id="16"><url>https://fotos15.apinmo.com/8930/28861227/6-47.jpg</url></image>
+<image id="17"><url>https://fotos15.apinmo.com/8930/28861227/6-45.jpg</url></image>
+<image id="18"><url>https://fotos15.apinmo.com/8930/28861227/6-44.jpg</url></image>
+<image id="19"><url>https://fotos15.apinmo.com/8930/28861227/6-48.jpg</url></image>
+<image id="20"><url>https://fotos15.apinmo.com/8930/28861227/6-18.jpg</url></image>
+<image id="21"><url>https://fotos15.apinmo.com/8930/28861227/6-46.jpg</url></image>
+<image id="22"><url>https://fotos15.apinmo.com/8930/28861227/6-43.jpg</url></image>
+<image id="23"><url>https://fotos15.apinmo.com/8930/28861227/6-42.jpg</url></image>
+<image id="24"><url>https://fotos15.apinmo.com/8930/28861227/6-40.jpg</url></image>
+<image id="25"><url>https://fotos15.apinmo.com/8930/28861227/6-38.jpg</url></image>
+<image id="26"><url>https://fotos15.apinmo.com/8930/28861227/6-35.jpg</url></image>
+<image id="27"><url>https://fotos15.apinmo.com/8930/28861227/6-34.jpg</url></image>
+<image id="28"><url>https://fotos15.apinmo.com/8930/28861227/6-15.jpg</url></image>
+<image id="29"><url>https://fotos15.apinmo.com/8930/28861227/6-16.jpg</url></image>
+<image id="30"><url>https://fotos15.apinmo.com/8930/28861227/6-17.jpg</url></image>
+<image id="31"><url>https://fotos15.apinmo.com/8930/28861227/6-27.jpg</url></image>
+<image id="32"><url>https://fotos15.apinmo.com/8930/28861227/6-25.jpg</url></image>
+<image id="33"><url>https://fotos15.apinmo.com/8930/28861227/6-24.jpg</url></image>
+<image id="34"><url>https://fotos15.apinmo.com/8930/28861227/6-23.jpg</url></image>
+<image id="35"><url>https://fotos15.apinmo.com/8930/28861227/6-21.jpg</url></image>
+<image id="36"><url>https://fotos15.apinmo.com/8930/28861227/6-52.jpg</url></image>
+<image id="37"><url>https://fotos15.apinmo.com/8930/28861227/6-2.jpg</url></image>
+<image id="38"><url>https://fotos15.apinmo.com/8930/28861227/6-4.jpg</url></image>
+<image id="39"><url>https://fotos15.apinmo.com/8930/28861227/6-36.jpg</url></image>
+<image id="40"><url>https://fotos15.apinmo.com/8930/28861227/6-7.jpg</url></image>
+<image id="41"><url>https://fotos15.apinmo.com/8930/28861227/6-22.jpg</url></image>
+<image id="42"><url>https://fotos15.apinmo.com/8930/28861227/6-53.jpg</url></image>
+</images>
+</property>
+</root>
