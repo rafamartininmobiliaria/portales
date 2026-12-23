@@ -155,4 +155,196 @@ Piso exterior en Ohanes (Almería), en un edificio de tres plantas construido en
 <image id="26"><url>https://fotos15.apinmo.com/8930/31158213/43-35.jpg</url></image>
 </images>
 </property>
+<property>
+<id>RMI00033</id>
+<date>2026-12-23 19:33:23</date>
+<ref>EXP14053</ref>
+<price>75000</price>
+<currency>EUR</currency>
+<price_freq>sale</price_freq>
+<new_build>0</new_build>
+<type>Casa</type>
+<town>Abrucena</town>
+<province>ALMERIA</province>
+<country>spain</country>
+<postal_code>04520</postal_code>
+<location><latitude>37.133787</latitude><longitude>-2.799633</longitude></location>
+<location_detail>Abrucena</location_detail>
+<beds>4</beds>
+<baths>1</baths>
+<pool>0</pool>
+<surface_area><built>158</built><plot>79</plot></surface_area>
+<energy_rating><efficiency_grade>E</efficiency_grade><consumption>E</consumption><consumption_value>175.31</consumption_value><emissions>D</emissions><emissions_value>34.37</emissions_value></energy_rating>
+<catastral></catastral>
+<desc><es>Cuatro dormitorios, terraza con vistas a la sierra y barbacoa, por 75.000 €.
+
+Lo que hay.
+Es una casa de 1965, de tres plantas, con 158 m² construidos y 131 m² útiles. Abajo tienes tres dormitorios y un baño. En la primera planta están el comedor, la cocina, otro dormitorio y el salón, con chimenea y vigas de madera. También hay un aseo y un sótano que ha servido de taller y despensa.
+
+Arriba, la terraza.
+La segunda planta es la que más vas a usar en verano. Sales a una terraza abierta a la sierra, y al lado tienes una segunda cocina y una sala con barbacoa de obra. Puedes comer fuera sin bajar a por nada.
+
+Lo que tienes que saber.
+La casa está usada y necesita reforma. No tiene garaje. Se vende sin muebles ni electrodomésticos. A cambio, compras cuatro dormitorios y una terraza grande por 75.000 €, y la arreglas a tu manera y a tu ritmo.
+
+Para fines de semana y vacaciones.
+Abrucena está en la falda de Sierra Nevada, a menos de una hora de Almería por autovía. En el pueblo hay tiendas y bares, y alrededor hay caminos para andar por el campo.
+
+Ven a verla.</es></desc>
+<features><feature>Terraza</feature><feature>Chimenea</feature></features>
+<images>
+<image id="1"><url>https://fotos15.apinmo.com/8930/28838125/43-24.jpg</url></image>
+<image id="2"><url>https://fotos15.apinmo.com/8930/28838125/43-25.jpg</url></image>
+<image id="3"><url>https://fotos15.apinmo.com/8930/28838125/43-26.jpg</url></image>
+<image id="4"><url>https://fotos15.apinmo.com/8930/28838125/43-2.jpg</url></image>
+<image id="5"><url>https://fotos15.apinmo.com/8930/28838125/43-3.jpg</url></image>
+<image id="6"><url>https://fotos15.apinmo.com/8930/28838125/43-4.jpg</url></image>
+<image id="7"><url>https://fotos15.apinmo.com/8930/28838125/43-5.jpg</url></image>
+<image id="8"><url>https://fotos15.apinmo.com/8930/28838125/43-6.jpg</url></image>
+<image id="9"><url>https://fotos15.apinmo.com/8930/28838125/43-8.jpg</url></image>
+<image id="10"><url>https://fotos15.apinmo.com/8930/28838125/43-11.jpg</url></image>
+<image id="11"><url>https://fotos15.apinmo.com/8930/28838125/43-12.jpg</url></image>
+<image id="12"><url>https://fotos15.apinmo.com/8930/28838125/43-13.jpg</url></image>
+<image id="13"><url>https://fotos15.apinmo.com/8930/28838125/43-14.jpg</url></image>
+<image id="14"><url>https://fotos15.apinmo.com/8930/28838125/43-15.jpg</url></image>
+<image id="15"><url>https://fotos15.apinmo.com/8930/28838125/43-16.jpg</url></image>
+<image id="16"><url>https://fotos15.apinmo.com/8930/28838125/43-17.jpg</url></image>
+<image id="17"><url>https://fotos15.apinmo.com/8930/28838125/43-18.jpg</url></image>
+<image id="18"><url>https://fotos15.apinmo.com/8930/28838125/43-19.jpg</url></image>
+<image id="19"><url>https://fotos15.apinmo.com/8930/28838125/43-22.jpg</url></image>
+<image id="20"><url>https://fotos15.apinmo.com/8930/28838125/43-23.jpg</url></image>
+<image id="21"><url>https://fotos15.apinmo.com/8930/28838125/43-30.jpg</url></image>
+<image id="22"><url>https://fotos15.apinmo.com/8930/28838125/43-33.jpg</url></image>
+<image id="23"><url>https://fotos15.apinmo.com/8930/28838125/43-34.jpg</url></image>
+<image id="24"><url>https://fotos15.apinmo.com/8930/28838125/43-35.jpg</url></image>
+<image id="25"><url>https://fotos15.apinmo.com/8930/28838125/43-36.jpg</url></image>
+</images>
+</property>
+<property>
+<id>RMI00035</id>
+<date>2026-12-23 19:33:23</date>
+<ref>EXP14081</ref>
+<price>225000</price>
+<currency>EUR</currency>
+<price_freq>sale</price_freq>
+<new_build>0</new_build>
+<type>Casa</type>
+<town>Vícar</town>
+<province>ALMERIA</province>
+<country>spain</country>
+<postal_code>04738</postal_code>
+<location><latitude>36.803841</latitude><longitude>-2.651900</longitude></location>
+<location_detail>Puebla de Vícar</location_detail>
+<beds>3</beds>
+<baths>1</baths>
+<pool>0</pool>
+<surface_area><built>221.01</built><plot>128</plot></surface_area>
+<energy_rating><efficiency_grade>E</efficiency_grade><consumption>E</consumption><consumption_value>161.9</consumption_value><emissions>E</emissions><emissions_value>31.0</emissions_value></energy_rating>
+<catastral></catastral>
+<desc><es>Tres dormitorios arriba, y abajo un garaje grande y un local para tu negocio. 225.000 €.
+
+Primero, la vivienda.
+La casa es de 1990 y tiene 221 m² construidos. Se vive en la planta de arriba: tres dormitorios, dos de ellos con salida a balcón, un baño con ducha, un patio interior y la cocina abierta al salón. El salón da a una terraza acristalada, con árboles justo enfrente. Ahí puedes desayunar casi todo el año.
+
+Abajo está lo que la hace distinta.
+En la planta baja tienes un garaje donde caben hasta cuatro vehículos grandes. Al lado hay un local, con su baño, que puede ser taller, almacén, despacho o el negocio que llevas tiempo pensando. Vives arriba y trabajas abajo, sin pagar otro alquiler.
+
+Lo que te conviene saber.
+La casa está cuidada y se puede habitar tal como está. Los acabados son los de su época, así que también puedes ponerla a tu gusto poco a poco. Son dos fincas registrales y se venden juntas. Se entrega vacía. 
+
+La zona.
+Estás cerca del Bulevar Ciudad de Vícar, con colegios y autobús a mano, y a unos 7 km del mar.
+
+¿Hablamos?</es></desc>
+<features><feature>Garaje</feature><feature>Terraza</feature><feature>Balcón</feature><feature>Lavadero</feature></features>
+<images>
+<image id="1"><url>https://fotos15.apinmo.com/8930/28856209/73-18.jpg</url></image>
+<image id="2"><url>https://fotos15.apinmo.com/8930/28856209/73-20.jpg</url></image>
+<image id="3"><url>https://fotos15.apinmo.com/8930/28856209/73-21.jpg</url></image>
+<image id="4"><url>https://fotos15.apinmo.com/8930/28856209/73-3.jpg</url></image>
+<image id="5"><url>https://fotos15.apinmo.com/8930/28856209/73-5.jpg</url></image>
+<image id="6"><url>https://fotos15.apinmo.com/8930/28856209/73-6.jpg</url></image>
+<image id="7"><url>https://fotos15.apinmo.com/8930/28856209/73-8.jpg</url></image>
+<image id="8"><url>https://fotos15.apinmo.com/8930/28856209/73-9.jpg</url></image>
+<image id="9"><url>https://fotos15.apinmo.com/8930/28856209/73-2.jpg</url></image>
+<image id="10"><url>https://fotos15.apinmo.com/8930/28856209/73-15.jpg</url></image>
+<image id="11"><url>https://fotos15.apinmo.com/8930/28856209/73-11.jpg</url></image>
+<image id="12"><url>https://fotos15.apinmo.com/8930/28856209/73-13.jpg</url></image>
+<image id="13"><url>https://fotos15.apinmo.com/8930/28856209/73-16.jpg</url></image>
+<image id="14"><url>https://fotos15.apinmo.com/8930/28856209/73-24.jpg</url></image>
+<image id="15"><url>https://fotos15.apinmo.com/8930/28856209/73-25.jpg</url></image>
+<image id="16"><url>https://fotos15.apinmo.com/8930/28856209/73-26.jpg</url></image>
+<image id="17"><url>https://fotos15.apinmo.com/8930/28856209/73-27.jpg</url></image>
+<image id="18"><url>https://fotos15.apinmo.com/8930/28856209/73-30.jpg</url></image>
+<image id="19"><url>https://fotos15.apinmo.com/8930/28856209/73-31.jpg</url></image>
+<image id="20"><url>https://fotos15.apinmo.com/8930/28856209/73-32.jpg</url></image>
+<image id="21"><url>https://fotos15.apinmo.com/8930/28856209/73-34.jpg</url></image>
+<image id="22"><url>https://fotos15.apinmo.com/8930/28856209/73-36.jpg</url></image>
+<image id="23"><url>https://fotos15.apinmo.com/8930/28856209/73-37.jpg</url></image>
+<image id="24"><url>https://fotos15.apinmo.com/8930/28856209/73-38.jpg</url></image>
+<image id="25"><url>https://fotos15.apinmo.com/8930/28856209/73-39.jpg</url></image>
+<image id="26"><url>https://fotos15.apinmo.com/8930/28856209/73-40.jpg</url></image>
+</images>
+</property>
+<property>
+<id>RMI00003</id>
+<date>2026-12-23 19:33:23</date>
+<ref>EXP17178</ref>
+<price>135000</price>
+<currency>EUR</currency>
+<price_freq>sale</price_freq>
+<new_build>0</new_build>
+<type>Piso</type>
+<town>Vícar</town>
+<province>Almería</province>
+<country>spain</country>
+<postal_code>04738</postal_code>
+<location><latitude>36.806179</latitude><longitude>-2.618231</longitude></location>
+<location_detail>La Gangosa</location_detail>
+<beds>3</beds>
+<baths>2</baths>
+<pool>0</pool>
+<surface_area><built>100.62</built></surface_area>
+<energy_rating><efficiency_grade>E</efficiency_grade><consumption>E</consumption><consumption_value>105.27</consumption_value><emissions>E</emissions><emissions_value>18.88</emissions_value></energy_rating>
+<catastral></catastral>
+<desc><es>Una cuarta planta al sur, con dos baños y plaza de garaje incluida. 135.000 €.
+
+Lo primero, la luz.
+El salón mira al sur y tiene balcón. Como estás en una cuarta planta, la vista se abre por encima de los tejados y al fondo asoma el mar, a lo lejos. En invierno el sol entra hasta el sofá.
+
+Cómo se vive.
+Hay tres dormitorios: dos dobles y uno individual que sirve de cuarto infantil o de despacho. Tienes dos baños, así que por la mañana nadie espera. La cocina es independiente y el lavadero va aparte. Son 100,62 m² construidos y 76 m² útiles, en un edificio de 2006 con ascensor.
+
+El coche, resuelto.
+La plaza de garaje está incluida en los 135.000 €. No hay que sumarla después.
+
+El barrio.
+El instituto Villa de Vícar está a unos 400 metros y el mar, a unos 5 km. Es zona de vida diaria, con lo necesario cerca.
+
+Si lo miras como inversión.
+Tres dormitorios, dos baños, ascensor y garaje son lo que suelen pedir las familias. Te ayudo a hacer los números con tu caso, sin prometerte rentabilidades.
+
+Hablemos.</es></desc>
+<features><feature>Garaje</feature><feature>Ascensor</feature><feature>Lavadero</feature></features>
+<images>
+<image id="1"><url>https://fotos15.apinmo.com/8930/31041411/1-15.jpg</url></image>
+<image id="2"><url>https://fotos15.apinmo.com/8930/31041411/1-16.jpg</url></image>
+<image id="3"><url>https://fotos15.apinmo.com/8930/31041411/1-22.jpg</url></image>
+<image id="4"><url>https://fotos15.apinmo.com/8930/31041411/1-24.jpg</url></image>
+<image id="5"><url>https://fotos15.apinmo.com/8930/31041411/1-27.jpg</url></image>
+<image id="6"><url>https://fotos15.apinmo.com/8930/31041411/1-17.jpg</url></image>
+<image id="7"><url>https://fotos15.apinmo.com/8930/31041411/1-20.jpg</url></image>
+<image id="8"><url>https://fotos15.apinmo.com/8930/31041411/1-1.jpg</url></image>
+<image id="9"><url>https://fotos15.apinmo.com/8930/31041411/1-2.jpg</url></image>
+<image id="10"><url>https://fotos15.apinmo.com/8930/31041411/1-4.jpg</url></image>
+<image id="11"><url>https://fotos15.apinmo.com/8930/31041411/1-5.jpg</url></image>
+<image id="12"><url>https://fotos15.apinmo.com/8930/31041411/1-7.jpg</url></image>
+<image id="13"><url>https://fotos15.apinmo.com/8930/31041411/1-10.jpg</url></image>
+<image id="14"><url>https://fotos15.apinmo.com/8930/31041411/1-12.jpg</url></image>
+<image id="15"><url>https://fotos15.apinmo.com/8930/31041411/1-9.jpg</url></image>
+<image id="16"><url>https://fotos15.apinmo.com/8930/31041411/1-14.jpg</url></image>
+<image id="17"><url>https://fotos15.apinmo.com/8930/31041411/1-21.jpg</url></image>
+<image id="18"><url>https://fotos15.apinmo.com/8930/31041411/1-28.jpg</url></image>
+</images>
+</property>
 </root>
