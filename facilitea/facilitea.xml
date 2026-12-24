@@ -157,7 +157,7 @@ Piso exterior en Ohanes (Almería), en un edificio de tres plantas construido en
 </property>
 <property>
 <id>RMI00033</id>
-<date>2026-12-24 16:37:44</date>
+<date>2026-12-24 19:18:15</date>
 <ref>EXP14053</ref>
 <price>75000</price>
 <currency>EUR</currency>
@@ -176,38 +176,37 @@ Piso exterior en Ohanes (Almería), en un edificio de tres plantas construido en
 <surface_area><built>158</built><plot>79</plot></surface_area>
 <energy_rating><efficiency_grade>E</efficiency_grade><consumption>E</consumption><consumption_value>175.31</consumption_value><emissions>D</emissions><emissions_value>34.37</emissions_value></energy_rating>
 <catastral></catastral>
-<desc><es>Cuatro dormitorios, terraza con vistas a la sierra y barbacoa, por 75.000 €.
+<desc><es>Una casa de pueblo a la que volver los fines de semana, con cuatro dormitorios y una terraza abierta a la sierra. Pide reforma y te lo digo desde el principio.
 
-Lo que hay.
-Es una casa de 1965, de tres plantas, con 158 m² construidos y 131 m² útiles. Abajo tienes tres dormitorios y un baño. En la primera planta están el comedor, la cocina, otro dormitorio y el salón, con chimenea y vigas de madera. También hay un aseo y un sótano que ha servido de taller y despensa.
+La terraza, lo mejor de la casa.
+En la segunda planta sales a una terraza con vistas a la sierra. Al lado tienes otra cocina y una sala con barbacoa de obra, así que comes arriba sin andar subiendo y bajando platos.
 
-Arriba, la terraza.
-La segunda planta es la que más vas a usar en verano. Sales a una terraza abierta a la sierra, y al lado tienes una segunda cocina y una sala con barbacoa de obra. Puedes comer fuera sin bajar a por nada.
+Cómo se reparte.
+En la planta baja hay tres dormitorios y un baño. En la primera, el comedor, la cocina, el cuarto dormitorio y el salón, con chimenea y vigas de madera. Además hay un aseo y un sótano que ha servido de taller y despensa.
 
-Lo que tienes que saber.
-La casa está usada y necesita reforma. No tiene garaje. Se vende sin muebles ni electrodomésticos. A cambio, compras cuatro dormitorios y una terraza grande por 75.000 €, y la arreglas a tu manera y a tu ritmo.
+Conviene saberlo.
+Son 158 m² construidos y 131 m² útiles. La construcción es de 1965. La casa está usada y necesita reforma. No tiene garaje y se vende sin muebles ni electrodomésticos. Puedes arreglarla por fases y empezar por la planta que más vayas a usar. Abrucena está en la falda de Sierra Nevada, a menos de una hora de Almería por autovía, y tiene tiendas y bares.
 
-Para fines de semana y vacaciones.
-Abrucena está en la falda de Sierra Nevada, a menos de una hora de Almería por autovía. En el pueblo hay tiendas y bares, y alrededor hay caminos para andar por el campo.
-
-Ven a verla.</es></desc>
-<features><feature>Terraza</feature><feature>Chimenea</feature></features>
+</es></desc>
+<features><feature>Terraza</feature><feature>Lavadero</feature><feature>Chimenea</feature></features>
 <images>
-<image id="1"><url>https://fotos15.apinmo.com/8930/28838125/68-19.jpg</url></image>
-<image id="2"><url>https://fotos15.apinmo.com/8930/28838125/68-2.jpg</url></image>
-<image id="3"><url>https://fotos15.apinmo.com/8930/28838125/68-3.jpg</url></image>
-<image id="4"><url>https://fotos15.apinmo.com/8930/28838125/68-6.jpg</url></image>
-<image id="5"><url>https://fotos15.apinmo.com/8930/28838125/68-7.jpg</url></image>
-<image id="6"><url>https://fotos15.apinmo.com/8930/28838125/68-8.jpg</url></image>
-<image id="7"><url>https://fotos15.apinmo.com/8930/28838125/68-9.jpg</url></image>
-<image id="8"><url>https://fotos15.apinmo.com/8930/28838125/68-10.jpg</url></image>
-<image id="9"><url>https://fotos15.apinmo.com/8930/28838125/68-11.jpg</url></image>
-<image id="10"><url>https://fotos15.apinmo.com/8930/28838125/68-12.jpg</url></image>
-<image id="11"><url>https://fotos15.apinmo.com/8930/28838125/68-13.jpg</url></image>
-<image id="12"><url>https://fotos15.apinmo.com/8930/28838125/68-14.jpg</url></image>
-<image id="13"><url>https://fotos15.apinmo.com/8930/28838125/68-16.jpg</url></image>
-<image id="14"><url>https://fotos15.apinmo.com/8930/28838125/68-23.jpg</url></image>
-<image id="15"><url>https://fotos15.apinmo.com/8930/28838125/68-24.jpg</url></image>
+<image id="1"><url>https://fotos15.apinmo.com/8930/28838125/109-21.jpg</url></image>
+<image id="2"><url>https://fotos15.apinmo.com/8930/28838125/109-2.jpg</url></image>
+<image id="3"><url>https://fotos15.apinmo.com/8930/28838125/109-3.jpg</url></image>
+<image id="4"><url>https://fotos15.apinmo.com/8930/28838125/109-4.jpg</url></image>
+<image id="5"><url>https://fotos15.apinmo.com/8930/28838125/109-6.jpg</url></image>
+<image id="6"><url>https://fotos15.apinmo.com/8930/28838125/109-8.jpg</url></image>
+<image id="7"><url>https://fotos15.apinmo.com/8930/28838125/109-9.jpg</url></image>
+<image id="8"><url>https://fotos15.apinmo.com/8930/28838125/109-10.jpg</url></image>
+<image id="9"><url>https://fotos15.apinmo.com/8930/28838125/109-11.jpg</url></image>
+<image id="10"><url>https://fotos15.apinmo.com/8930/28838125/109-12.jpg</url></image>
+<image id="11"><url>https://fotos15.apinmo.com/8930/28838125/109-13.jpg</url></image>
+<image id="12"><url>https://fotos15.apinmo.com/8930/28838125/109-14.jpg</url></image>
+<image id="13"><url>https://fotos15.apinmo.com/8930/28838125/109-15.jpg</url></image>
+<image id="14"><url>https://fotos15.apinmo.com/8930/28838125/109-16.jpg</url></image>
+<image id="15"><url>https://fotos15.apinmo.com/8930/28838125/109-18.jpg</url></image>
+<image id="16"><url>https://fotos15.apinmo.com/8930/28838125/109-28.jpg</url></image>
+<image id="17"><url>https://fotos15.apinmo.com/8930/28838125/109-29.jpg</url></image>
 </images>
 </property>
 <property>
