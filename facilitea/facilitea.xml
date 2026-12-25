@@ -3,7 +3,7 @@
 <kyero><feed_version>3</feed_version></kyero>
 <property>
 <id>RMI00037</id>
-<date>2026-12-24 16:06:12</date>
+<date>2026-12-25 13:32:04</date>
 <ref>EXP14097</ref>
 <price>925000</price>
 <currency>EUR</currency>
@@ -98,11 +98,14 @@ Porque oportunidades así no aparecen dos veces.</es></desc>
 <image id="40"><url>https://fotos15.apinmo.com/8930/28861227/6-7.jpg</url></image>
 <image id="41"><url>https://fotos15.apinmo.com/8930/28861227/6-22.jpg</url></image>
 <image id="42"><url>https://fotos15.apinmo.com/8930/28861227/6-53.jpg</url></image>
+<image id="43"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/28861227/6-56.jpg</url></image>
+<image id="44"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/28861227/6-57.jpg</url></image>
+<image id="45"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/28861227/6-58.jpg</url></image>
 </images>
 </property>
 <property>
 <id>RMI00077</id>
-<date>2026-12-23 18:54:06</date>
+<date>2026-12-25 13:32:04</date>
 <ref>EXP17331</ref>
 <price>78900</price>
 <currency>EUR</currency>
@@ -153,11 +156,12 @@ Piso exterior en Ohanes (Almería), en un edificio de tres plantas construido en
 <image id="24"><url>https://fotos15.apinmo.com/8930/31158213/43-33.jpg</url></image>
 <image id="25"><url>https://fotos15.apinmo.com/8930/31158213/43-34.jpg</url></image>
 <image id="26"><url>https://fotos15.apinmo.com/8930/31158213/43-35.jpg</url></image>
+<image id="27"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/31158213/43-11.jpg</url></image>
 </images>
 </property>
 <property>
 <id>RMI00033</id>
-<date>2026-12-24 19:18:15</date>
+<date>2026-12-25 13:32:04</date>
 <ref>EXP14053</ref>
 <price>75000</price>
 <currency>EUR</currency>
@@ -207,11 +211,14 @@ Son 158 m² construidos y 131 m² útiles. La construcción es de 1965. La casa 
 <image id="15"><url>https://fotos15.apinmo.com/8930/28838125/109-18.jpg</url></image>
 <image id="16"><url>https://fotos15.apinmo.com/8930/28838125/109-28.jpg</url></image>
 <image id="17"><url>https://fotos15.apinmo.com/8930/28838125/109-29.jpg</url></image>
+<image id="18"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/28838125/109-25.jpg</url></image>
+<image id="19"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/28838125/109-26.jpg</url></image>
+<image id="20"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/28838125/109-27.jpg</url></image>
 </images>
 </property>
 <property>
 <id>RMI00035</id>
-<date>2026-12-23 19:33:23</date>
+<date>2026-12-25 13:32:04</date>
 <ref>EXP14081</ref>
 <price>225000</price>
 <currency>EUR</currency>
@@ -273,11 +280,12 @@ Estás cerca del Bulevar Ciudad de Vícar, con colegios y autobús a mano, y a u
 <image id="24"><url>https://fotos15.apinmo.com/8930/28856209/73-38.jpg</url></image>
 <image id="25"><url>https://fotos15.apinmo.com/8930/28856209/73-39.jpg</url></image>
 <image id="26"><url>https://fotos15.apinmo.com/8930/28856209/73-40.jpg</url></image>
+<image id="27"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/28856209/73-43.jpg</url></image>
 </images>
 </property>
 <property>
 <id>RMI00003</id>
-<date>2026-12-23 19:33:23</date>
+<date>2026-12-25 13:32:04</date>
 <ref>EXP17178</ref>
 <price>135000</price>
 <currency>EUR</currency>
@@ -334,6 +342,7 @@ Hablemos.</es></desc>
 <image id="16"><url>https://fotos15.apinmo.com/8930/31041411/1-14.jpg</url></image>
 <image id="17"><url>https://fotos15.apinmo.com/8930/31041411/1-21.jpg</url></image>
 <image id="18"><url>https://fotos15.apinmo.com/8930/31041411/1-28.jpg</url></image>
+<image id="19"><tags><tag>floorplan</tag></tags><url>https://fotos15.apinmo.com/8930/31041411/1-30.jpg</url></image>
 </images>
 </property>
 </root>
